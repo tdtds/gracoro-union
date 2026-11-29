@@ -2,11 +2,17 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-11-28T23:49:32+09:00",
-  "participants": 33,
-  "total_count": 91,
-  "counted_posts": 68,
+  "generated_at": "2026-11-29T12:50:07+09:00",
+  "participants": 34,
+  "total_count": 95,
+  "counted_posts": 72,
   "standings": [
+    {
+      "handle": "ppoi.bsky.social",
+      "display_name": "PPOI",
+      "count": 8,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g43cnkwzmxw6zmxhgi66sxy3/bafkreid75k67wbx6ot2pbpibk7ijbqetwptslsr6anu4gqo5qfl7im432u"
+    },
     {
       "handle": "pocketp.bsky.social",
       "display_name": "ポケ",
@@ -26,16 +32,16 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gprs2gnb24rb6fwy5q3v53vg/bafkreihhdxm7rgrrwygai6gf45qggk2g3xpoomhjx4o7xujyn2yciyd5lm"
     },
     {
-      "handle": "ppoi.bsky.social",
-      "display_name": "PPOI",
-      "count": 7,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g43cnkwzmxw6zmxhgi66sxy3/bafkreid75k67wbx6ot2pbpibk7ijbqetwptslsr6anu4gqo5qfl7im432u"
-    },
-    {
       "handle": "takkanm.bsky.social",
       "display_name": "takkanm.bsky.social",
       "count": 4,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xe5y6bx434zyuhyho6vklpqt/bafkreia2k27w4scap4zle6nhloalk3iw3z3ug5qhjvwclxwfqggbkdleie"
+    },
+    {
+      "handle": "hs9587.bsky.social",
+      "display_name": "hs9587.bsky.social",
+      "count": 4,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dpboaj6zslupfvh55s745uqh/bafkreido6h6422obpcnci2t5p53dnsqkj3m7lzpmpp46pccvmx3lg2rqlq"
     },
     {
       "handle": "anya-i.bsky.social",
@@ -48,12 +54,6 @@
       "display_name": "DALUMA♪",
       "count": 4,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ektv663sn5gs7rf4n7rgotqx/bafkreid754w2ks6du6me5yhqjvmi4xyhq36d3ts6klodt46bfpsdzy2lpq"
-    },
-    {
-      "handle": "hs9587.bsky.social",
-      "display_name": "hs9587.bsky.social",
-      "count": 3,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dpboaj6zslupfvh55s745uqh/bafkreido6h6422obpcnci2t5p53dnsqkj3m7lzpmpp46pccvmx3lg2rqlq"
     },
     {
       "handle": "yamasa.bsky.social",
@@ -122,6 +122,12 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3vm57fplarih5f5lpi2ixxeg/bafkreie7gdxs7ypr6swxxefw4m2josmftu72ofitq443srwr6qjq4oks3u"
     },
     {
+      "handle": "ysmr3104.bsky.social",
+      "display_name": "さとし 📷🌟🗻☕️ Satoshi",
+      "count": 2,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:354msocxidqdgg7xg32fyecc/bafkreigad4tcklgw3d6qamsbyg4yk6lm6qdjoigpxayrcpumsloj3n7nyu"
+    },
+    {
       "handle": "gurags.bsky.social",
       "display_name": "ぐら",
       "count": 2,
@@ -188,12 +194,6 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:igizk7vdt2lcstxjbzpjayta/bafkreicdklejbkoemmgd4yqvtffc4dg4xxz7luakfu5zxnm5ky6jypjyya"
     },
     {
-      "handle": "ysmr3104.bsky.social",
-      "display_name": "さとし 📷🌟🗻☕️ Satoshi",
-      "count": 1,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:354msocxidqdgg7xg32fyecc/bafkreigad4tcklgw3d6qamsbyg4yk6lm6qdjoigpxayrcpumsloj3n7nyu"
-    },
-    {
       "handle": "kurano3.bsky.social",
       "display_name": "KURANO Sadayuki",
       "count": 1,
@@ -204,6 +204,12 @@
       "display_name": "ニノ",
       "count": 1,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:cj5aornxsvutnrhjc6mm36ms/bafkreicrxzn6guxyryzi7hedcgz6vflftyxokjeuwfrpwn6kibd7jqwnom"
+    },
+    {
+      "handle": "amab.bsky.social",
+      "display_name": "ふつうの甘えび",
+      "count": 1,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:53ow5rn25tu6yyamayrd3hxw/bafkreidqze6eg5r7njjmwfn4ofsaeypunozsg2nh4rh3ojqi6iy7s54wye"
     }
   ]
 }
