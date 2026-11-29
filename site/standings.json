@@ -2,28 +2,28 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-11-29T12:50:07+09:00",
+  "generated_at": "2026-11-29T23:49:32+09:00",
   "participants": 34,
-  "total_count": 95,
-  "counted_posts": 72,
+  "total_count": 99,
+  "counted_posts": 75,
   "standings": [
-    {
-      "handle": "ppoi.bsky.social",
-      "display_name": "PPOI",
-      "count": 8,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g43cnkwzmxw6zmxhgi66sxy3/bafkreid75k67wbx6ot2pbpibk7ijbqetwptslsr6anu4gqo5qfl7im432u"
-    },
     {
       "handle": "pocketp.bsky.social",
       "display_name": "ポケ",
-      "count": 8,
+      "count": 10,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bgvq4aimxqfh3owblzydrscs/bafkreibylod7fvvqwa4dmkxfo476z3m2i2gnsbcyh35onciyyhfsjejysa"
     },
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる☆なっすぃ～🐇🩵♣️ @望月うとと宣伝部青空支部(自称)",
-      "count": 8,
+      "count": 9,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
+    },
+    {
+      "handle": "ppoi.bsky.social",
+      "display_name": "PPOI",
+      "count": 8,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g43cnkwzmxw6zmxhgi66sxy3/bafkreid75k67wbx6ot2pbpibk7ijbqetwptslsr6anu4gqo5qfl7im432u"
     },
     {
       "handle": "tanigawa.bsky.social",
@@ -86,6 +86,12 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:cluw7hzd46c6oljwprrw6slt/bafkreigf3gexf32bbuib6mfrwkib46jfrcjhvg475jdxowi5phzb5qs32a"
     },
     {
+      "handle": "mfjt.jp",
+      "display_name": "oɹıɥɐsɐɯ ɐʇıɾnɟ",
+      "count": 3,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:vmthqq65lqtilkew6sxvdlbo/bafkreianm7dljdhyste2btvoh75hpphglcvnpbk2fotqpp5tohrms35c2i"
+    },
+    {
       "handle": "tdtds.jp",
       "display_name": "tdtds / 革小物工房LGTM",
       "count": 2,
@@ -132,12 +138,6 @@
       "display_name": "ぐら",
       "count": 2,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:asl3nyv72drjfrilziiwftck/bafkreibwu6n2uhu7hkxasxeofumg5rmrtlcvoez7axetpnh6n6un74br6y"
-    },
-    {
-      "handle": "mfjt.jp",
-      "display_name": "oɹıɥɐsɐɯ ɐʇıɾnɟ",
-      "count": 2,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:vmthqq65lqtilkew6sxvdlbo/bafkreianm7dljdhyste2btvoh75hpphglcvnpbk2fotqpp5tohrms35c2i"
     },
     {
       "handle": "shin0o.bsky.social",
