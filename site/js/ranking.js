@@ -36,8 +36,13 @@
     }
     status.textContent = '公式集計 ' + fmtDateTime(data.generated_at) + ' 時点 (1時間ごとに更新)';
 
+    var allCounts = standings.map(function (p) { return p.count; });
     standings.slice(0, 50).forEach(function (person) {
       var li = document.createElement('li');
+      // 同数は同順位: 順位 = 1 + 自分より個数が多い人数
+      var rank = 1 + allCounts.filter(function (c) { return c > person.count; }).length;
+      li.setAttribute('data-rank', rank);
+      if (rank <= 3) li.className = 'rank-' + rank;
 
       var a = document.createElement('a');
       a.href = 'https://bsky.app/profile/' + encodeURIComponent(person.handle);
