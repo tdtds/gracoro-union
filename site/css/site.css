@@ -83,7 +83,6 @@ h1 img {
 /* ---- ランキング行 ---- */
 #ranking ol {
   margin-left: 0;
-  counter-reset: rank;
 }
 
 #ranking li {
@@ -100,8 +99,7 @@ h1 img {
 #ranking li:hover { background: rgba(240, 124, 0, 0.11); }
 
 #ranking li::before {
-  counter-increment: rank;
-  content: counter(rank);
+  content: attr(data-rank);
   flex: 0 0 auto;
   width: 28px;
   height: 28px;
@@ -115,12 +113,12 @@ h1 img {
   text-align: center;
   font-variant-numeric: tabular-nums;
 }
-#ranking li:nth-child(1)::before { background: linear-gradient(160deg, #eec21a, #c99600); }
-#ranking li:nth-child(2)::before { background: linear-gradient(160deg, #c3cbd1, #8f979e); }
-#ranking li:nth-child(3)::before { background: linear-gradient(160deg, #d59a58, #a56a35); }
-#ranking li:nth-child(1) { background: rgba(238, 194, 26, 0.13); }
-#ranking li:nth-child(2) { background: rgba(160, 170, 178, 0.13); }
-#ranking li:nth-child(3) { background: rgba(213, 154, 88, 0.14); }
+#ranking li.rank-1::before { background: linear-gradient(160deg, #eec21a, #c99600); }
+#ranking li.rank-2::before { background: linear-gradient(160deg, #c3cbd1, #8f979e); }
+#ranking li.rank-3::before { background: linear-gradient(160deg, #d59a58, #a56a35); }
+#ranking li.rank-1 { background: rgba(238, 194, 26, 0.13); }
+#ranking li.rank-2 { background: rgba(160, 170, 178, 0.13); }
+#ranking li.rank-3 { background: rgba(213, 154, 88, 0.14); }
 
 #ranking li a {
   float: none;
