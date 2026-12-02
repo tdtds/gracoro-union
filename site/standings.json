@@ -2,10 +2,10 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-01T23:49:27+09:00",
-  "participants": 34,
-  "total_count": 130,
-  "counted_posts": 100,
+  "generated_at": "2026-12-02T12:50:05+09:00",
+  "participants": 35,
+  "total_count": 135,
+  "counted_posts": 104,
   "standings": [
     {
       "handle": "pocketp.bsky.social",
@@ -16,13 +16,13 @@
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる☆なっすぃ～🐇🩵♣️ @望月うとと宣伝部青空支部(自称)",
-      "count": 13,
+      "count": 14,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
       "handle": "ppoi.bsky.social",
       "display_name": "PPOI",
-      "count": 11,
+      "count": 12,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g43cnkwzmxw6zmxhgi66sxy3/bafkreid75k67wbx6ot2pbpibk7ijbqetwptslsr6anu4gqo5qfl7im432u"
     },
     {
@@ -122,6 +122,12 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:634y4pmtpfspdjd5zhx5bmsn/bafkreicwjroj2tvy4565cwhrlpe3uiqqkb3yphbmg3zy7lnugu4q2xr2ou"
     },
     {
+      "handle": "y-aki.bsky.social",
+      "display_name": "y-Aki",
+      "count": 2,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6snp36zofbvtybdkuqzu4noo/bafkreidiw2zefukz44qznmkxa2z3r4ke63sinntwuzvgxcch5qfiumdoa4"
+    },
+    {
       "handle": "maripony.bsky.social",
       "display_name": "maripony.bsky.social",
       "count": 2,
@@ -164,6 +170,12 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:cj5aornxsvutnrhjc6mm36ms/bafkreicrxzn6guxyryzi7hedcgz6vflftyxokjeuwfrpwn6kibd7jqwnom"
     },
     {
+      "handle": "kazmasa5150.bsky.social",
+      "display_name": "kazmasa5150",
+      "count": 2,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gddar3qy3vb4vlmtkjc24hcn/bafkreihrze6kxtvpne4wla5vxqqvpcr6dec54szjrca6p42wtry7lwyyvi"
+    },
+    {
       "handle": "nanaitanbo.bsky.social",
       "display_name": "七井",
       "count": 1,
@@ -186,12 +198,6 @@
       "display_name": "mininekochip.bsky.social",
       "count": 1,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:rbl4cvc5tfmdxz5rrwsnn2me/bafkreih3vcwbbnei4s6fiubyh3jxjuyheb7oo63fycn5em55kr5pdwhgse"
-    },
-    {
-      "handle": "y-aki.bsky.social",
-      "display_name": "y-Aki",
-      "count": 1,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6snp36zofbvtybdkuqzu4noo/bafkreidiw2zefukz44qznmkxa2z3r4ke63sinntwuzvgxcch5qfiumdoa4"
     },
     {
       "handle": "inutame.bsky.social",
