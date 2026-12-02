@@ -2,15 +2,15 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-02T12:50:05+09:00",
+  "generated_at": "2026-12-02T23:49:28+09:00",
   "participants": 35,
-  "total_count": 135,
-  "counted_posts": 104,
+  "total_count": 139,
+  "counted_posts": 108,
   "standings": [
     {
       "handle": "pocketp.bsky.social",
       "display_name": "ポケ",
-      "count": 14,
+      "count": 15,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bgvq4aimxqfh3owblzydrscs/bafkreibylod7fvvqwa4dmkxfo476z3m2i2gnsbcyh35onciyyhfsjejysa"
     },
     {
@@ -32,16 +32,16 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gprs2gnb24rb6fwy5q3v53vg/bafkreihhdxm7rgrrwygai6gf45qggk2g3xpoomhjx4o7xujyn2yciyd5lm"
     },
     {
+      "handle": "ak2next.bsky.social",
+      "display_name": "ak2next.bsky.social",
+      "count": 7,
+      "avatar": null
+    },
+    {
       "handle": "tdtds.jp",
       "display_name": "tdtds / 革小物工房LGTM",
       "count": 6,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qhcvkcxwhsdjmqcibkq42puu/bafkreiaeo4icaaf3emqff4gwdzgwwoqbtfysuzarfl7cssa6d5hvdpn7ra"
-    },
-    {
-      "handle": "ak2next.bsky.social",
-      "display_name": "ak2next.bsky.social",
-      "count": 6,
-      "avatar": null
     },
     {
       "handle": "takkanm.bsky.social",
@@ -86,28 +86,28 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ektv663sn5gs7rf4n7rgotqx/bafkreid754w2ks6du6me5yhqjvmi4xyhq36d3ts6klodt46bfpsdzy2lpq"
     },
     {
+      "handle": "mkouhei.bsky.social",
+      "display_name": "Kouhei Maeda",
+      "count": 4,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qbkmsuicsa52yhhjk3y4y23k/bafkreicvcl2gbsaez4kb54wiv4i5zf7a7hyop4uc5lq4hv2uhvttlmvo7e"
+    },
+    {
       "handle": "gurags.bsky.social",
       "display_name": "ぐら",
       "count": 4,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:asl3nyv72drjfrilziiwftck/bafkreibwu6n2uhu7hkxasxeofumg5rmrtlcvoez7axetpnh6n6un74br6y"
     },
     {
-      "handle": "mkouhei.bsky.social",
-      "display_name": "Kouhei Maeda",
-      "count": 3,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qbkmsuicsa52yhhjk3y4y23k/bafkreicvcl2gbsaez4kb54wiv4i5zf7a7hyop4uc5lq4hv2uhvttlmvo7e"
+      "handle": "mfjt.jp",
+      "display_name": "oɹıɥɐsɐɯ ɐʇıɾnɟ",
+      "count": 4,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:vmthqq65lqtilkew6sxvdlbo/bafkreianm7dljdhyste2btvoh75hpphglcvnpbk2fotqpp5tohrms35c2i"
     },
     {
       "handle": "sanmorishi.bsky.social",
       "display_name": "さんたまりあ＠もりし",
       "count": 3,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:cluw7hzd46c6oljwprrw6slt/bafkreigf3gexf32bbuib6mfrwkib46jfrcjhvg475jdxowi5phzb5qs32a"
-    },
-    {
-      "handle": "mfjt.jp",
-      "display_name": "oɹıɥɐsɐɯ ɐʇıɾnɟ",
-      "count": 3,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:vmthqq65lqtilkew6sxvdlbo/bafkreianm7dljdhyste2btvoh75hpphglcvnpbk2fotqpp5tohrms35c2i"
     },
     {
       "handle": "minimum2scp.bsky.social",
