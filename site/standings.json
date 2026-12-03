@@ -2,11 +2,17 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-02T23:49:28+09:00",
+  "generated_at": "2026-12-03T12:50:09+09:00",
   "participants": 35,
-  "total_count": 139,
-  "counted_posts": 108,
+  "total_count": 143,
+  "counted_posts": 112,
   "standings": [
+    {
+      "handle": "nathyxyb52.bsky.social",
+      "display_name": "まじかる☆なっすぃ～🐇🩵♣️ @望月うとと宣伝部青空支部(自称)",
+      "count": 17,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
+    },
     {
       "handle": "pocketp.bsky.social",
       "display_name": "ポケ",
@@ -14,15 +20,9 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bgvq4aimxqfh3owblzydrscs/bafkreibylod7fvvqwa4dmkxfo476z3m2i2gnsbcyh35onciyyhfsjejysa"
     },
     {
-      "handle": "nathyxyb52.bsky.social",
-      "display_name": "まじかる☆なっすぃ～🐇🩵♣️ @望月うとと宣伝部青空支部(自称)",
-      "count": 14,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
-    },
-    {
       "handle": "ppoi.bsky.social",
       "display_name": "PPOI",
-      "count": 12,
+      "count": 13,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g43cnkwzmxw6zmxhgi66sxy3/bafkreid75k67wbx6ot2pbpibk7ijbqetwptslsr6anu4gqo5qfl7im432u"
     },
     {
