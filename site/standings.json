@@ -2,27 +2,27 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-04T23:49:32+09:00",
-  "participants": 36,
-  "total_count": 167,
-  "counted_posts": 129,
+  "generated_at": "2026-12-05T12:50:04+09:00",
+  "participants": 37,
+  "total_count": 173,
+  "counted_posts": 134,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる☆なっすぃ～🐇🩵♣️ @望月うとと宣伝部青空支部(自称)",
-      "count": 23,
+      "count": 24,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
       "handle": "pocketp.bsky.social",
       "display_name": "ポケ",
-      "count": 19,
+      "count": 21,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bgvq4aimxqfh3owblzydrscs/bafkreibylod7fvvqwa4dmkxfo476z3m2i2gnsbcyh35onciyyhfsjejysa"
     },
     {
       "handle": "ppoi.bsky.social",
       "display_name": "PPOI",
-      "count": 13,
+      "count": 14,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g43cnkwzmxw6zmxhgi66sxy3/bafkreid75k67wbx6ot2pbpibk7ijbqetwptslsr6anu4gqo5qfl7im432u"
     },
     {
@@ -40,7 +40,7 @@
     {
       "handle": "hs9587.bsky.social",
       "display_name": "hs9587.bsky.social",
-      "count": 6,
+      "count": 7,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dpboaj6zslupfvh55s745uqh/bafkreido6h6422obpcnci2t5p53dnsqkj3m7lzpmpp46pccvmx3lg2rqlq"
     },
     {
@@ -222,6 +222,12 @@
       "display_name": "ふつうの甘えび",
       "count": 1,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:53ow5rn25tu6yyamayrd3hxw/bafkreidqze6eg5r7njjmwfn4ofsaeypunozsg2nh4rh3ojqi6iy7s54wye"
+    },
+    {
+      "handle": "tkusano.jp",
+      "display_name": "草野貴之 (Kusano Takayuki)",
+      "count": 1,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:urj4pkche2yvpr5ilj4ykteu/bafkreihkhwjzrrsev4t5mhgupufvz4thjsrlz4jkvx7psjv5lnvdl3khae"
     }
   ]
 }
