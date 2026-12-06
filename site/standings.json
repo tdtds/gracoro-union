@@ -2,10 +2,10 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-06T12:50:02+09:00",
+  "generated_at": "2026-12-06T23:49:28+09:00",
   "participants": 38,
-  "total_count": 194,
-  "counted_posts": 149,
+  "total_count": 200,
+  "counted_posts": 153,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
@@ -32,16 +32,16 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gprs2gnb24rb6fwy5q3v53vg/bafkreihhdxm7rgrrwygai6gf45qggk2g3xpoomhjx4o7xujyn2yciyd5lm"
     },
     {
+      "handle": "tdtds.jp",
+      "display_name": "tdtds / 革小物工房LGTM",
+      "count": 9,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qhcvkcxwhsdjmqcibkq42puu/bafkreiaeo4icaaf3emqff4gwdzgwwoqbtfysuzarfl7cssa6d5hvdpn7ra"
+    },
+    {
       "handle": "hs9587.bsky.social",
       "display_name": "hs9587.bsky.social",
       "count": 8,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dpboaj6zslupfvh55s745uqh/bafkreido6h6422obpcnci2t5p53dnsqkj3m7lzpmpp46pccvmx3lg2rqlq"
-    },
-    {
-      "handle": "tdtds.jp",
-      "display_name": "tdtds / 革小物工房LGTM",
-      "count": 8,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qhcvkcxwhsdjmqcibkq42puu/bafkreiaeo4icaaf3emqff4gwdzgwwoqbtfysuzarfl7cssa6d5hvdpn7ra"
     },
     {
       "handle": "ak2next.bsky.social",
@@ -50,10 +50,22 @@
       "avatar": null
     },
     {
+      "handle": "taigo35.bsky.social",
+      "display_name": "taigo",
+      "count": 8,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g3zh4orjrpf6kk2ktiduttwh/bafkreigyc232gbadgfv4rti4dcfnnqin6gklvzorva25u7phvokgug6ive"
+    },
+    {
       "handle": "takkanm.bsky.social",
       "display_name": "takkanm.bsky.social",
       "count": 7,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xe5y6bx434zyuhyho6vklpqt/bafkreia2k27w4scap4zle6nhloalk3iw3z3ug5qhjvwclxwfqggbkdleie"
+    },
+    {
+      "handle": "mizusawa.freelance.ne.jp",
+      "display_name": "水沢祐/T.Azami",
+      "count": 7,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:p2iq5amlxw4pybsifha6xxs6/bafkreiax6sn4i4x5k257u2fa3u3tyuiqbxnun5i3vqy773olpilvhdsyku"
     },
     {
       "handle": "mfjt.jp",
@@ -74,12 +86,6 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ak2vac5jdmi72szfelph36xj/bafkreigmzyf2gy2x77e7mwpf2rifhpnjjj4bxjyxrxik2imsqjzi273gyi"
     },
     {
-      "handle": "mizusawa.freelance.ne.jp",
-      "display_name": "水沢祐/T.Azami",
-      "count": 5,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:p2iq5amlxw4pybsifha6xxs6/bafkreiax6sn4i4x5k257u2fa3u3tyuiqbxnun5i3vqy773olpilvhdsyku"
-    },
-    {
       "handle": "mkouhei.bsky.social",
       "display_name": "Kouhei Maeda",
       "count": 5,
@@ -90,12 +96,6 @@
       "display_name": "ぐら",
       "count": 5,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:asl3nyv72drjfrilziiwftck/bafkreibwu6n2uhu7hkxasxeofumg5rmrtlcvoez7axetpnh6n6un74br6y"
-    },
-    {
-      "handle": "taigo35.bsky.social",
-      "display_name": "taigo",
-      "count": 5,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g3zh4orjrpf6kk2ktiduttwh/bafkreigyc232gbadgfv4rti4dcfnnqin6gklvzorva25u7phvokgug6ive"
     },
     {
       "handle": "yamasa.bsky.social",
