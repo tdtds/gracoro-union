@@ -2,27 +2,27 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-05T23:50:06+09:00",
+  "generated_at": "2026-12-06T12:50:02+09:00",
   "participants": 38,
-  "total_count": 187,
-  "counted_posts": 142,
+  "total_count": 194,
+  "counted_posts": 149,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる☆なっすぃ～🐇🩵♣️ @望月うとと宣伝部青空支部(自称)",
-      "count": 26,
+      "count": 28,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
       "handle": "pocketp.bsky.social",
       "display_name": "ポケ",
-      "count": 21,
+      "count": 22,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bgvq4aimxqfh3owblzydrscs/bafkreibylod7fvvqwa4dmkxfo476z3m2i2gnsbcyh35onciyyhfsjejysa"
     },
     {
       "handle": "ppoi.bsky.social",
       "display_name": "PPOI",
-      "count": 14,
+      "count": 15,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g43cnkwzmxw6zmxhgi66sxy3/bafkreid75k67wbx6ot2pbpibk7ijbqetwptslsr6anu4gqo5qfl7im432u"
     },
     {
@@ -30,6 +30,12 @@
       "display_name": "谷川",
       "count": 13,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gprs2gnb24rb6fwy5q3v53vg/bafkreihhdxm7rgrrwygai6gf45qggk2g3xpoomhjx4o7xujyn2yciyd5lm"
+    },
+    {
+      "handle": "hs9587.bsky.social",
+      "display_name": "hs9587.bsky.social",
+      "count": 8,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dpboaj6zslupfvh55s745uqh/bafkreido6h6422obpcnci2t5p53dnsqkj3m7lzpmpp46pccvmx3lg2rqlq"
     },
     {
       "handle": "tdtds.jp",
@@ -48,12 +54,6 @@
       "display_name": "takkanm.bsky.social",
       "count": 7,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xe5y6bx434zyuhyho6vklpqt/bafkreia2k27w4scap4zle6nhloalk3iw3z3ug5qhjvwclxwfqggbkdleie"
-    },
-    {
-      "handle": "hs9587.bsky.social",
-      "display_name": "hs9587.bsky.social",
-      "count": 7,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dpboaj6zslupfvh55s745uqh/bafkreido6h6422obpcnci2t5p53dnsqkj3m7lzpmpp46pccvmx3lg2rqlq"
     },
     {
       "handle": "mfjt.jp",
@@ -128,6 +128,12 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:cluw7hzd46c6oljwprrw6slt/bafkreigf3gexf32bbuib6mfrwkib46jfrcjhvg475jdxowi5phzb5qs32a"
     },
     {
+      "handle": "shin0o.bsky.social",
+      "display_name": "shin0O",
+      "count": 3,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:chqie2psdpwygyj6vbrxspdq/bafkreieilon5lqvrd2mmoeh2yl75onmlxkqp2ouid5u453szrajvkb4i2a"
+    },
+    {
       "handle": "nainaijuju.bsky.social",
       "display_name": "ニノ",
       "count": 3,
@@ -170,16 +176,16 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3vm57fplarih5f5lpi2ixxeg/bafkreie7gdxs7ypr6swxxefw4m2josmftu72ofitq443srwr6qjq4oks3u"
     },
     {
-      "handle": "shin0o.bsky.social",
-      "display_name": "shin0O",
-      "count": 2,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:chqie2psdpwygyj6vbrxspdq/bafkreieilon5lqvrd2mmoeh2yl75onmlxkqp2ouid5u453szrajvkb4i2a"
-    },
-    {
       "handle": "suigyuk.bsky.social",
       "display_name": "suigyuk.bsky.social",
       "count": 2,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:b5cwhr6msdp5cnzf43nwasuy/bafkreifzjplidfsdlkhrgty3glhstdhz4jemyv2n55vwuxn4b2ox76kem4"
+    },
+    {
+      "handle": "kurano3.bsky.social",
+      "display_name": "KURANO Sadayuki",
+      "count": 2,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:omkasqbaavnl4vgyiuzq3hya/bafkreifggpofkpnhfhabvb4wn2rb2ezhcve4xpfvvubtrzs2vx6a2f4h7m"
     },
     {
       "handle": "kazmasa5150.bsky.social",
@@ -216,12 +222,6 @@
       "display_name": "いぬため",
       "count": 1,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:igizk7vdt2lcstxjbzpjayta/bafkreicdklejbkoemmgd4yqvtffc4dg4xxz7luakfu5zxnm5ky6jypjyya"
-    },
-    {
-      "handle": "kurano3.bsky.social",
-      "display_name": "KURANO Sadayuki",
-      "count": 1,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:omkasqbaavnl4vgyiuzq3hya/bafkreifggpofkpnhfhabvb4wn2rb2ezhcve4xpfvvubtrzs2vx6a2f4h7m"
     },
     {
       "handle": "amab.bsky.social",
