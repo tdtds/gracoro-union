@@ -2,15 +2,15 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-08T12:50:05+09:00",
+  "generated_at": "2026-12-08T23:49:26+09:00",
   "participants": 38,
-  "total_count": 213,
-  "counted_posts": 163,
+  "total_count": 221,
+  "counted_posts": 170,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる☆なっすぃ～🐇🩵♣️ @望月うとと宣伝部青空支部(自称)",
-      "count": 31,
+      "count": 34,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
@@ -28,8 +28,14 @@
     {
       "handle": "tanigawa.bsky.social",
       "display_name": "谷川",
-      "count": 13,
+      "count": 15,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gprs2gnb24rb6fwy5q3v53vg/bafkreihhdxm7rgrrwygai6gf45qggk2g3xpoomhjx4o7xujyn2yciyd5lm"
+    },
+    {
+      "handle": "ak2next.bsky.social",
+      "display_name": "ak2next.bsky.social",
+      "count": 10,
+      "avatar": null
     },
     {
       "handle": "tdtds.jp",
@@ -42,12 +48,6 @@
       "display_name": "hs9587.bsky.social",
       "count": 8,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dpboaj6zslupfvh55s745uqh/bafkreido6h6422obpcnci2t5p53dnsqkj3m7lzpmpp46pccvmx3lg2rqlq"
-    },
-    {
-      "handle": "ak2next.bsky.social",
-      "display_name": "ak2next.bsky.social",
-      "count": 8,
-      "avatar": null
     },
     {
       "handle": "taigo35.bsky.social",
@@ -76,7 +76,7 @@
     {
       "handle": "mfjt.jp",
       "display_name": "oɹıɥɐsɐɯ ɐʇıɾnɟ",
-      "count": 6,
+      "count": 7,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:vmthqq65lqtilkew6sxvdlbo/bafkreianm7dljdhyste2btvoh75hpphglcvnpbk2fotqpp5tohrms35c2i"
     },
     {
