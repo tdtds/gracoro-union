@@ -2,21 +2,21 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-10T12:50:02+09:00",
-  "participants": 40,
-  "total_count": 257,
-  "counted_posts": 184,
+  "generated_at": "2026-12-10T23:49:19+09:00",
+  "participants": 41,
+  "total_count": 265,
+  "counted_posts": 191,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる☆なっすぃ～🐇🩵♣️ @望月うとと宣伝部青空支部(自称)",
-      "count": 36,
+      "count": 38,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
       "handle": "pocketp.bsky.social",
       "display_name": "ポケ",
-      "count": 26,
+      "count": 28,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bgvq4aimxqfh3owblzydrscs/bafkreibylod7fvvqwa4dmkxfo476z3m2i2gnsbcyh35onciyyhfsjejysa"
     },
     {
@@ -44,16 +44,22 @@
       "avatar": null
     },
     {
+      "handle": "hs9587.bsky.social",
+      "display_name": "hs9587.bsky.social",
+      "count": 10,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dpboaj6zslupfvh55s745uqh/bafkreido6h6422obpcnci2t5p53dnsqkj3m7lzpmpp46pccvmx3lg2rqlq"
+    },
+    {
       "handle": "tdtds.jp",
       "display_name": "tdtds / 革小物工房LGTM",
       "count": 10,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qhcvkcxwhsdjmqcibkq42puu/bafkreiaeo4icaaf3emqff4gwdzgwwoqbtfysuzarfl7cssa6d5hvdpn7ra"
     },
     {
-      "handle": "hs9587.bsky.social",
-      "display_name": "hs9587.bsky.social",
+      "handle": "gurags.bsky.social",
+      "display_name": "ぐら",
       "count": 9,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dpboaj6zslupfvh55s745uqh/bafkreido6h6422obpcnci2t5p53dnsqkj3m7lzpmpp46pccvmx3lg2rqlq"
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:asl3nyv72drjfrilziiwftck/bafkreibwu6n2uhu7hkxasxeofumg5rmrtlcvoez7axetpnh6n6un74br6y"
     },
     {
       "handle": "mizusawa.freelance.ne.jp",
@@ -72,12 +78,6 @@
       "display_name": "takkanm.bsky.social",
       "count": 7,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xe5y6bx434zyuhyho6vklpqt/bafkreia2k27w4scap4zle6nhloalk3iw3z3ug5qhjvwclxwfqggbkdleie"
-    },
-    {
-      "handle": "gurags.bsky.social",
-      "display_name": "ぐら",
-      "count": 7,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:asl3nyv72drjfrilziiwftck/bafkreibwu6n2uhu7hkxasxeofumg5rmrtlcvoez7axetpnh6n6un74br6y"
     },
     {
       "handle": "mfjt.jp",
@@ -246,6 +246,12 @@
       "display_name": "草野貴之 (Kusano Takayuki)",
       "count": 1,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:urj4pkche2yvpr5ilj4ykteu/bafkreihkhwjzrrsev4t5mhgupufvz4thjsrlz4jkvx7psjv5lnvdl3khae"
+    },
+    {
+      "handle": "ntee.bsky.social",
+      "display_name": "NT",
+      "count": 1,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:43timbigcscd5ohhztymiwqc/bafkreif25rfrvzaayan3mizmxqistnzesqiouwuw4hr4dpmjs3yztm3lnu"
     }
   ]
 }
