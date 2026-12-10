@@ -2,15 +2,15 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-09T23:49:24+09:00",
-  "participants": 38,
-  "total_count": 232,
-  "counted_posts": 179,
+  "generated_at": "2026-12-10T12:50:02+09:00",
+  "participants": 40,
+  "total_count": 257,
+  "counted_posts": 184,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる☆なっすぃ～🐇🩵♣️ @望月うとと宣伝部青空支部(自称)",
-      "count": 35,
+      "count": 36,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
@@ -22,8 +22,14 @@
     {
       "handle": "ppoi.bsky.social",
       "display_name": "PPOI",
-      "count": 19,
+      "count": 21,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g43cnkwzmxw6zmxhgi66sxy3/bafkreid75k67wbx6ot2pbpibk7ijbqetwptslsr6anu4gqo5qfl7im432u"
+    },
+    {
+      "handle": "icyblue.bsky.social",
+      "display_name": "ひうみん＠青空",
+      "count": 20,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bc6bhan2z6hxcs2swouyauwr/bafkreigcf53u3adhfjjwsikcx3qc7qz4wef4y4vbrbdl7rbrar3qfnqkzy"
     },
     {
       "handle": "tanigawa.bsky.social",
@@ -198,6 +204,12 @@
       "display_name": "てってってー",
       "count": 2,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mzchm2nkwtbukxpi4v2y3ask/bafkreicp5z4wb2pxu7cgps4bbzrspgbmn2sibljygp75w4jfxizg7ruolm"
+    },
+    {
+      "handle": "hashtag-trend-ja.digitune.org",
+      "display_name": "ハッシュタグトレンド(ja)",
+      "count": 2,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:434tl2fsuffsnwtmazavofxy/bafkreibsndsh5gyd4qudhlf62fxquo3dadle6vonj32sxgwjob3jzsjzym"
     },
     {
       "handle": "rinrinne.bsky.social",
