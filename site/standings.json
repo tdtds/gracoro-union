@@ -2,15 +2,15 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-10T23:49:19+09:00",
+  "generated_at": "2026-12-11T12:49:52+09:00",
   "participants": 41,
-  "total_count": 265,
-  "counted_posts": 191,
+  "total_count": 272,
+  "counted_posts": 196,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる☆なっすぃ～🐇🩵♣️ @望月うとと宣伝部青空支部(自称)",
-      "count": 38,
+      "count": 39,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
@@ -22,7 +22,7 @@
     {
       "handle": "ppoi.bsky.social",
       "display_name": "PPOI",
-      "count": 21,
+      "count": 22,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g43cnkwzmxw6zmxhgi66sxy3/bafkreid75k67wbx6ot2pbpibk7ijbqetwptslsr6anu4gqo5qfl7im432u"
     },
     {
@@ -56,16 +56,16 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qhcvkcxwhsdjmqcibkq42puu/bafkreiaeo4icaaf3emqff4gwdzgwwoqbtfysuzarfl7cssa6d5hvdpn7ra"
     },
     {
+      "handle": "mizusawa.freelance.ne.jp",
+      "display_name": "水沢祐/T.Azami",
+      "count": 10,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:p2iq5amlxw4pybsifha6xxs6/bafkreiax6sn4i4x5k257u2fa3u3tyuiqbxnun5i3vqy773olpilvhdsyku"
+    },
+    {
       "handle": "gurags.bsky.social",
       "display_name": "ぐら",
       "count": 9,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:asl3nyv72drjfrilziiwftck/bafkreibwu6n2uhu7hkxasxeofumg5rmrtlcvoez7axetpnh6n6un74br6y"
-    },
-    {
-      "handle": "mizusawa.freelance.ne.jp",
-      "display_name": "水沢祐/T.Azami",
-      "count": 8,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:p2iq5amlxw4pybsifha6xxs6/bafkreiax6sn4i4x5k257u2fa3u3tyuiqbxnun5i3vqy773olpilvhdsyku"
     },
     {
       "handle": "taigo35.bsky.social",
@@ -128,6 +128,18 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6snp36zofbvtybdkuqzu4noo/bafkreidiw2zefukz44qznmkxa2z3r4ke63sinntwuzvgxcch5qfiumdoa4"
     },
     {
+      "handle": "tetetep.bsky.social",
+      "display_name": "てってってー",
+      "count": 4,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mzchm2nkwtbukxpi4v2y3ask/bafkreicp5z4wb2pxu7cgps4bbzrspgbmn2sibljygp75w4jfxizg7ruolm"
+    },
+    {
+      "handle": "nagachika.bsky.social",
+      "display_name": "nagachika",
+      "count": 3,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:634y4pmtpfspdjd5zhx5bmsn/bafkreicwjroj2tvy4565cwhrlpe3uiqqkb3yphbmg3zy7lnugu4q2xr2ou"
+    },
+    {
       "handle": "maripony.bsky.social",
       "display_name": "maripony.bsky.social",
       "count": 3,
@@ -164,12 +176,6 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mnjoc5m7y6pic2tnovsjqwp4/bafkreifl3gfa6snxqhzgcang7uckmb2nmlwo4qomc6jr4ihhmhynirvbgm"
     },
     {
-      "handle": "nagachika.bsky.social",
-      "display_name": "nagachika",
-      "count": 2,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:634y4pmtpfspdjd5zhx5bmsn/bafkreicwjroj2tvy4565cwhrlpe3uiqqkb3yphbmg3zy7lnugu4q2xr2ou"
-    },
-    {
       "handle": "freedomcat.com",
       "display_name": "shino",
       "count": 2,
@@ -198,12 +204,6 @@
       "display_name": "kazmasa5150",
       "count": 2,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gddar3qy3vb4vlmtkjc24hcn/bafkreihrze6kxtvpne4wla5vxqqvpcr6dec54szjrca6p42wtry7lwyyvi"
-    },
-    {
-      "handle": "tetetep.bsky.social",
-      "display_name": "てってってー",
-      "count": 2,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mzchm2nkwtbukxpi4v2y3ask/bafkreicp5z4wb2pxu7cgps4bbzrspgbmn2sibljygp75w4jfxizg7ruolm"
     },
     {
       "handle": "hashtag-trend-ja.digitune.org",
@@ -255,4 +255,3 @@
     }
   ]
 }
-
