@@ -2,15 +2,15 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-13T12:50:09+09:00",
+  "generated_at": "2026-12-13T23:49:24+09:00",
   "participants": 41,
-  "total_count": 315,
-  "counted_posts": 224,
+  "total_count": 319,
+  "counted_posts": 228,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
-      "display_name": "まじかる☆なっすぃ～🐇🩵♣️ @望月うとと宣伝部青空支部(自称)",
-      "count": 44,
+      "display_name": "まじかる🐇🩵♣️なっすぃ～",
+      "count": 46,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
@@ -38,28 +38,28 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bc6bhan2z6hxcs2swouyauwr/bafkreigcf53u3adhfjjwsikcx3qc7qz4wef4y4vbrbdl7rbrar3qfnqkzy"
     },
     {
+      "handle": "ak2next.bsky.social",
+      "display_name": "ak2next.bsky.social",
+      "count": 14,
+      "avatar": null
+    },
+    {
       "handle": "tdtds.jp",
       "display_name": "tdtds / 革小物工房LGTM",
       "count": 13,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qhcvkcxwhsdjmqcibkq42puu/bafkreiaeo4icaaf3emqff4gwdzgwwoqbtfysuzarfl7cssa6d5hvdpn7ra"
     },
     {
-      "handle": "ak2next.bsky.social",
-      "display_name": "ak2next.bsky.social",
+      "handle": "taigo35.bsky.social",
+      "display_name": "taigo",
       "count": 13,
-      "avatar": null
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g3zh4orjrpf6kk2ktiduttwh/bafkreigyc232gbadgfv4rti4dcfnnqin6gklvzorva25u7phvokgug6ive"
     },
     {
       "handle": "hs9587.bsky.social",
       "display_name": "hs9587.bsky.social",
       "count": 12,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dpboaj6zslupfvh55s745uqh/bafkreido6h6422obpcnci2t5p53dnsqkj3m7lzpmpp46pccvmx3lg2rqlq"
-    },
-    {
-      "handle": "taigo35.bsky.social",
-      "display_name": "taigo",
-      "count": 12,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g3zh4orjrpf6kk2ktiduttwh/bafkreigyc232gbadgfv4rti4dcfnnqin6gklvzorva25u7phvokgug6ive"
     },
     {
       "handle": "mizusawa.freelance.ne.jp",
