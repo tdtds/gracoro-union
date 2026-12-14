@@ -2,15 +2,15 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-14T12:50:08+09:00",
-  "participants": 41,
-  "total_count": 319,
-  "counted_posts": 228,
+  "generated_at": "2026-12-14T23:49:12+09:00",
+  "participants": 42,
+  "total_count": 328,
+  "counted_posts": 236,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる🐇🩵♣️なっすぃ～",
-      "count": 46,
+      "count": 47,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
@@ -20,16 +20,16 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bgvq4aimxqfh3owblzydrscs/bafkreibylod7fvvqwa4dmkxfo476z3m2i2gnsbcyh35onciyyhfsjejysa"
     },
     {
+      "handle": "ppoi.bsky.social",
+      "display_name": "PPOI",
+      "count": 26,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g43cnkwzmxw6zmxhgi66sxy3/bafkreid75k67wbx6ot2pbpibk7ijbqetwptslsr6anu4gqo5qfl7im432u"
+    },
+    {
       "handle": "tanigawa.bsky.social",
       "display_name": "谷川",
       "count": 25,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gprs2gnb24rb6fwy5q3v53vg/bafkreihhdxm7rgrrwygai6gf45qggk2g3xpoomhjx4o7xujyn2yciyd5lm"
-    },
-    {
-      "handle": "ppoi.bsky.social",
-      "display_name": "PPOI",
-      "count": 24,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g43cnkwzmxw6zmxhgi66sxy3/bafkreid75k67wbx6ot2pbpibk7ijbqetwptslsr6anu4gqo5qfl7im432u"
     },
     {
       "handle": "icyblue.bsky.social",
@@ -64,19 +64,19 @@
     {
       "handle": "mizusawa.freelance.ne.jp",
       "display_name": "水沢祐/T.Azami",
-      "count": 11,
+      "count": 12,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:p2iq5amlxw4pybsifha6xxs6/bafkreiax6sn4i4x5k257u2fa3u3tyuiqbxnun5i3vqy773olpilvhdsyku"
     },
     {
       "handle": "gurags.bsky.social",
       "display_name": "ぐら",
-      "count": 9,
+      "count": 11,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:asl3nyv72drjfrilziiwftck/bafkreibwu6n2uhu7hkxasxeofumg5rmrtlcvoez7axetpnh6n6un74br6y"
     },
     {
       "handle": "takkanm.bsky.social",
       "display_name": "takkanm.bsky.social",
-      "count": 7,
+      "count": 8,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xe5y6bx434zyuhyho6vklpqt/bafkreia2k27w4scap4zle6nhloalk3iw3z3ug5qhjvwclxwfqggbkdleie"
     },
     {
@@ -128,6 +128,12 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6snp36zofbvtybdkuqzu4noo/bafkreidiw2zefukz44qznmkxa2z3r4ke63sinntwuzvgxcch5qfiumdoa4"
     },
     {
+      "handle": "ysmr3104.bsky.social",
+      "display_name": "さとし 📷🌟🗻☕️ Satoshi",
+      "count": 4,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:354msocxidqdgg7xg32fyecc/bafkreigad4tcklgw3d6qamsbyg4yk6lm6qdjoigpxayrcpumsloj3n7nyu"
+    },
+    {
       "handle": "nainaijuju.bsky.social",
       "display_name": "ニノ",
       "count": 4,
@@ -150,12 +156,6 @@
       "display_name": "maripony.bsky.social",
       "count": 3,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:jx7boel57ebxogo7exwiqrpa/bafkreiayxwey54t2mg3hf7tyfdjo7xe3sqavcxgt5nzvmbqfc2etkj2nqm"
-    },
-    {
-      "handle": "ysmr3104.bsky.social",
-      "display_name": "さとし 📷🌟🗻☕️ Satoshi",
-      "count": 3,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:354msocxidqdgg7xg32fyecc/bafkreigad4tcklgw3d6qamsbyg4yk6lm6qdjoigpxayrcpumsloj3n7nyu"
     },
     {
       "handle": "sanmorishi.bsky.social",
@@ -252,6 +252,12 @@
       "display_name": "NT",
       "count": 1,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:43timbigcscd5ohhztymiwqc/bafkreif25rfrvzaayan3mizmxqistnzesqiouwuw4hr4dpmjs3yztm3lnu"
+    },
+    {
+      "handle": "muse.freelance.ne.jp",
+      "display_name": "Muse",
+      "count": 1,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:iassak5zafbjmusz65imdrr4/bafkreifgykjxyyoighfqh36rw4xv76zwcnnlexsfsb3uuvjol6kijqwugu"
     }
   ]
 }
