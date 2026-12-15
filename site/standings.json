@@ -2,21 +2,21 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-15T12:50:07+09:00",
+  "generated_at": "2026-12-15T23:49:26+09:00",
   "participants": 42,
-  "total_count": 334,
-  "counted_posts": 242,
+  "total_count": 340,
+  "counted_posts": 246,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる🐇🩵♣️なっすぃ～",
-      "count": 49,
+      "count": 50,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
       "handle": "pocketp.bsky.social",
       "display_name": "ポケ",
-      "count": 34,
+      "count": 36,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bgvq4aimxqfh3owblzydrscs/bafkreibylod7fvvqwa4dmkxfo476z3m2i2gnsbcyh35onciyyhfsjejysa"
     },
     {
@@ -38,6 +38,12 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bc6bhan2z6hxcs2swouyauwr/bafkreigcf53u3adhfjjwsikcx3qc7qz4wef4y4vbrbdl7rbrar3qfnqkzy"
     },
     {
+      "handle": "tdtds.jp",
+      "display_name": "tdtds / 革小物工房LGTM",
+      "count": 15,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qhcvkcxwhsdjmqcibkq42puu/bafkreiaeo4icaaf3emqff4gwdzgwwoqbtfysuzarfl7cssa6d5hvdpn7ra"
+    },
+    {
       "handle": "ak2next.bsky.social",
       "display_name": "ak2next.bsky.social",
       "count": 14,
@@ -48,12 +54,6 @@
       "display_name": "hs9587.bsky.social",
       "count": 13,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dpboaj6zslupfvh55s745uqh/bafkreido6h6422obpcnci2t5p53dnsqkj3m7lzpmpp46pccvmx3lg2rqlq"
-    },
-    {
-      "handle": "tdtds.jp",
-      "display_name": "tdtds / 革小物工房LGTM",
-      "count": 13,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qhcvkcxwhsdjmqcibkq42puu/bafkreiaeo4icaaf3emqff4gwdzgwwoqbtfysuzarfl7cssa6d5hvdpn7ra"
     },
     {
       "handle": "taigo35.bsky.social",
@@ -70,7 +70,7 @@
     {
       "handle": "gurags.bsky.social",
       "display_name": "ぐら",
-      "count": 11,
+      "count": 12,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:asl3nyv72drjfrilziiwftck/bafkreibwu6n2uhu7hkxasxeofumg5rmrtlcvoez7axetpnh6n6un74br6y"
     },
     {
