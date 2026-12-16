@@ -2,27 +2,27 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-15T23:49:26+09:00",
+  "generated_at": "2026-12-16T12:50:02+09:00",
   "participants": 42,
-  "total_count": 340,
-  "counted_posts": 246,
+  "total_count": 348,
+  "counted_posts": 252,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる🐇🩵♣️なっすぃ～",
-      "count": 50,
+      "count": 51,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
       "handle": "pocketp.bsky.social",
       "display_name": "ポケ",
-      "count": 36,
+      "count": 38,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bgvq4aimxqfh3owblzydrscs/bafkreibylod7fvvqwa4dmkxfo476z3m2i2gnsbcyh35onciyyhfsjejysa"
     },
     {
       "handle": "ppoi.bsky.social",
       "display_name": "PPOI",
-      "count": 27,
+      "count": 28,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g43cnkwzmxw6zmxhgi66sxy3/bafkreid75k67wbx6ot2pbpibk7ijbqetwptslsr6anu4gqo5qfl7im432u"
     },
     {
@@ -40,7 +40,7 @@
     {
       "handle": "tdtds.jp",
       "display_name": "tdtds / 革小物工房LGTM",
-      "count": 15,
+      "count": 16,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qhcvkcxwhsdjmqcibkq42puu/bafkreiaeo4icaaf3emqff4gwdzgwwoqbtfysuzarfl7cssa6d5hvdpn7ra"
     },
     {
@@ -106,7 +106,7 @@
     {
       "handle": "anya-i.bsky.social",
       "display_name": "aya",
-      "count": 5,
+      "count": 6,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2hvobflqc4irfojvvbmmk6a3/bafkreibyjmlc7gb6tr6nh5txzfvd3fm2lp47j3wvamspxoyficlkecunfm"
     },
     {
@@ -120,6 +120,12 @@
       "display_name": "y-Aki",
       "count": 5,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6snp36zofbvtybdkuqzu4noo/bafkreidiw2zefukz44qznmkxa2z3r4ke63sinntwuzvgxcch5qfiumdoa4"
+    },
+    {
+      "handle": "shin0o.bsky.social",
+      "display_name": "shin0O",
+      "count": 5,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:chqie2psdpwygyj6vbrxspdq/bafkreieilon5lqvrd2mmoeh2yl75onmlxkqp2ouid5u453szrajvkb4i2a"
     },
     {
       "handle": "daluma-po.bsky.social",
@@ -162,12 +168,6 @@
       "display_name": "さんたまりあ＠もりし",
       "count": 3,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:cluw7hzd46c6oljwprrw6slt/bafkreigf3gexf32bbuib6mfrwkib46jfrcjhvg475jdxowi5phzb5qs32a"
-    },
-    {
-      "handle": "shin0o.bsky.social",
-      "display_name": "shin0O",
-      "count": 3,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:chqie2psdpwygyj6vbrxspdq/bafkreieilon5lqvrd2mmoeh2yl75onmlxkqp2ouid5u453szrajvkb4i2a"
     },
     {
       "handle": "kurano3.bsky.social",
@@ -261,4 +261,3 @@
     }
   ]
 }
-
