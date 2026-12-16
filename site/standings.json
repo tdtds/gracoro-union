@@ -2,15 +2,15 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-16T12:50:02+09:00",
-  "participants": 42,
-  "total_count": 348,
-  "counted_posts": 252,
+  "generated_at": "2026-12-16T23:49:25+09:00",
+  "participants": 43,
+  "total_count": 354,
+  "counted_posts": 256,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる🐇🩵♣️なっすぃ～",
-      "count": 51,
+      "count": 53,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
@@ -28,7 +28,7 @@
     {
       "handle": "tanigawa.bsky.social",
       "display_name": "谷川",
-      "count": 25,
+      "count": 27,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gprs2gnb24rb6fwy5q3v53vg/bafkreihhdxm7rgrrwygai6gf45qggk2g3xpoomhjx4o7xujyn2yciyd5lm"
     },
     {
@@ -210,6 +210,12 @@
       "display_name": "ハッシュタグトレンド(ja)",
       "count": 2,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:434tl2fsuffsnwtmazavofxy/bafkreibsndsh5gyd4qudhlf62fxquo3dadle6vonj32sxgwjob3jzsjzym"
+    },
+    {
+      "handle": "hetakomo.bsky.social",
+      "display_name": "hetakomo/出涸らし",
+      "count": 2,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:p7xq6bvopmc2djlvvzg3fszl/bafkreibdfebmonuf7fu2apn2kl3mcv6wmy6mm3lnwaymso63iveo3vmzhq"
     },
     {
       "handle": "rinrinne.bsky.social",
