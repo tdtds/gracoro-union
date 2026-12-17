@@ -2,21 +2,21 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-17T12:50:09+09:00",
+  "generated_at": "2026-12-17T23:49:14+09:00",
   "participants": 43,
-  "total_count": 358,
-  "counted_posts": 260,
+  "total_count": 364,
+  "counted_posts": 265,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる🐇🩵♣️なっすぃ～",
-      "count": 55,
+      "count": 56,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
       "handle": "pocketp.bsky.social",
       "display_name": "ポケ",
-      "count": 38,
+      "count": 40,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bgvq4aimxqfh3owblzydrscs/bafkreibylod7fvvqwa4dmkxfo476z3m2i2gnsbcyh35onciyyhfsjejysa"
     },
     {
@@ -28,7 +28,7 @@
     {
       "handle": "tanigawa.bsky.social",
       "display_name": "谷川",
-      "count": 27,
+      "count": 28,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gprs2gnb24rb6fwy5q3v53vg/bafkreihhdxm7rgrrwygai6gf45qggk2g3xpoomhjx4o7xujyn2yciyd5lm"
     },
     {
@@ -80,16 +80,16 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:xe5y6bx434zyuhyho6vklpqt/bafkreia2k27w4scap4zle6nhloalk3iw3z3ug5qhjvwclxwfqggbkdleie"
     },
     {
+      "handle": "yamasa.bsky.social",
+      "display_name": "やまさ",
+      "count": 8,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ktsk2rmjapthqffqhi725ckk/bafkreihsare7nkq62ehfaujmhdr2yril6gf5fewkh6hovao2eej6o34vea"
+    },
+    {
       "handle": "mkouhei.bsky.social",
       "display_name": "Kouhei Maeda",
       "count": 8,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qbkmsuicsa52yhhjk3y4y23k/bafkreicvcl2gbsaez4kb54wiv4i5zf7a7hyop4uc5lq4hv2uhvttlmvo7e"
-    },
-    {
-      "handle": "yamasa.bsky.social",
-      "display_name": "やまさ",
-      "count": 7,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ktsk2rmjapthqffqhi725ckk/bafkreihsare7nkq62ehfaujmhdr2yril6gf5fewkh6hovao2eej6o34vea"
     },
     {
       "handle": "nanaitanbo.bsky.social",
@@ -164,6 +164,12 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:jx7boel57ebxogo7exwiqrpa/bafkreiayxwey54t2mg3hf7tyfdjo7xe3sqavcxgt5nzvmbqfc2etkj2nqm"
     },
     {
+      "handle": "freedomcat.com",
+      "display_name": "shino",
+      "count": 3,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mezohccz6q2lvatzegioj7x7/bafkreibxviomaeey3zjcxdzgoupox22nky4yb72uhn5zw22fesrrarkkka"
+    },
+    {
       "handle": "sanmorishi.bsky.social",
       "display_name": "さんたまりあ＠もりし",
       "count": 3,
@@ -180,12 +186,6 @@
       "display_name": "YAMADA Tsuyoshi",
       "count": 2,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mnjoc5m7y6pic2tnovsjqwp4/bafkreifl3gfa6snxqhzgcang7uckmb2nmlwo4qomc6jr4ihhmhynirvbgm"
-    },
-    {
-      "handle": "freedomcat.com",
-      "display_name": "shino",
-      "count": 2,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mezohccz6q2lvatzegioj7x7/bafkreibxviomaeey3zjcxdzgoupox22nky4yb72uhn5zw22fesrrarkkka"
     },
     {
       "handle": "kan.fushihara.net",
