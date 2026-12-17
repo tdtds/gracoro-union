@@ -2,15 +2,15 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-16T23:49:25+09:00",
+  "generated_at": "2026-12-17T12:50:09+09:00",
   "participants": 43,
-  "total_count": 354,
-  "counted_posts": 256,
+  "total_count": 358,
+  "counted_posts": 260,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる🐇🩵♣️なっすぃ～",
-      "count": 53,
+      "count": 55,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
@@ -22,7 +22,7 @@
     {
       "handle": "ppoi.bsky.social",
       "display_name": "PPOI",
-      "count": 28,
+      "count": 29,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g43cnkwzmxw6zmxhgi66sxy3/bafkreid75k67wbx6ot2pbpibk7ijbqetwptslsr6anu4gqo5qfl7im432u"
     },
     {
@@ -40,7 +40,7 @@
     {
       "handle": "tdtds.jp",
       "display_name": "tdtds / 革小物工房LGTM",
-      "count": 16,
+      "count": 17,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qhcvkcxwhsdjmqcibkq42puu/bafkreiaeo4icaaf3emqff4gwdzgwwoqbtfysuzarfl7cssa6d5hvdpn7ra"
     },
     {
