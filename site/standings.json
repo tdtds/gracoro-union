@@ -2,15 +2,15 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-17T23:49:14+09:00",
-  "participants": 43,
-  "total_count": 364,
-  "counted_posts": 265,
+  "generated_at": "2026-12-18T12:50:11+09:00",
+  "participants": 44,
+  "total_count": 368,
+  "counted_posts": 269,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる🐇🩵♣️なっすぃ～",
-      "count": 56,
+      "count": 57,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
@@ -56,6 +56,12 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dpboaj6zslupfvh55s745uqh/bafkreido6h6422obpcnci2t5p53dnsqkj3m7lzpmpp46pccvmx3lg2rqlq"
     },
     {
+      "handle": "gurags.bsky.social",
+      "display_name": "ぐら",
+      "count": 13,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:asl3nyv72drjfrilziiwftck/bafkreibwu6n2uhu7hkxasxeofumg5rmrtlcvoez7axetpnh6n6un74br6y"
+    },
+    {
       "handle": "taigo35.bsky.social",
       "display_name": "taigo",
       "count": 13,
@@ -66,12 +72,6 @@
       "display_name": "水沢祐/T.Azami",
       "count": 12,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:p2iq5amlxw4pybsifha6xxs6/bafkreiax6sn4i4x5k257u2fa3u3tyuiqbxnun5i3vqy773olpilvhdsyku"
-    },
-    {
-      "handle": "gurags.bsky.social",
-      "display_name": "ぐら",
-      "count": 12,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:asl3nyv72drjfrilziiwftck/bafkreibwu6n2uhu7hkxasxeofumg5rmrtlcvoez7axetpnh6n6un74br6y"
     },
     {
       "handle": "takkanm.bsky.social",
@@ -110,16 +110,16 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2hvobflqc4irfojvvbmmk6a3/bafkreibyjmlc7gb6tr6nh5txzfvd3fm2lp47j3wvamspxoyficlkecunfm"
     },
     {
+      "handle": "y-aki.bsky.social",
+      "display_name": "y-Aki",
+      "count": 6,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6snp36zofbvtybdkuqzu4noo/bafkreidiw2zefukz44qznmkxa2z3r4ke63sinntwuzvgxcch5qfiumdoa4"
+    },
+    {
       "handle": "krbshi.bsky.social",
       "display_name": "くるぶし",
       "count": 5,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ak2vac5jdmi72szfelph36xj/bafkreigmzyf2gy2x77e7mwpf2rifhpnjjj4bxjyxrxik2imsqjzi273gyi"
-    },
-    {
-      "handle": "y-aki.bsky.social",
-      "display_name": "y-Aki",
-      "count": 5,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6snp36zofbvtybdkuqzu4noo/bafkreidiw2zefukz44qznmkxa2z3r4ke63sinntwuzvgxcch5qfiumdoa4"
     },
     {
       "handle": "shin0o.bsky.social",
@@ -264,6 +264,12 @@
       "display_name": "Muse",
       "count": 1,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:iassak5zafbjmusz65imdrr4/bafkreifgykjxyyoighfqh36rw4xv76zwcnnlexsfsb3uuvjol6kijqwugu"
+    },
+    {
+      "handle": "ohtomi.bsky.social",
+      "display_name": "Kenichi Ohtomi",
+      "count": 1,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2yc6sgxkzwax6zhns72xehkz/bafkreieq7ojo5jsayftyxdq35dkg5lgaig64upoejr3uwlzqb5mowq4yra"
     }
   ]
 }
