@@ -2,15 +2,15 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-19T12:50:07+09:00",
-  "participants": 44,
-  "total_count": 385,
-  "counted_posts": 283,
+  "generated_at": "2026-12-19T23:49:24+09:00",
+  "participants": 45,
+  "total_count": 391,
+  "counted_posts": 288,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる🐇🩵♣️なっすぃ～",
-      "count": 61,
+      "count": 62,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
@@ -74,6 +74,12 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:asl3nyv72drjfrilziiwftck/bafkreibwu6n2uhu7hkxasxeofumg5rmrtlcvoez7axetpnh6n6un74br6y"
     },
     {
+      "handle": "mkouhei.bsky.social",
+      "display_name": "Kouhei Maeda",
+      "count": 9,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qbkmsuicsa52yhhjk3y4y23k/bafkreicvcl2gbsaez4kb54wiv4i5zf7a7hyop4uc5lq4hv2uhvttlmvo7e"
+    },
+    {
       "handle": "takkanm.bsky.social",
       "display_name": "takkanm.bsky.social",
       "count": 8,
@@ -84,12 +90,6 @@
       "display_name": "やまさ",
       "count": 8,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ktsk2rmjapthqffqhi725ckk/bafkreihsare7nkq62ehfaujmhdr2yril6gf5fewkh6hovao2eej6o34vea"
-    },
-    {
-      "handle": "mkouhei.bsky.social",
-      "display_name": "Kouhei Maeda",
-      "count": 8,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qbkmsuicsa52yhhjk3y4y23k/bafkreicvcl2gbsaez4kb54wiv4i5zf7a7hyop4uc5lq4hv2uhvttlmvo7e"
     },
     {
       "handle": "nanaitanbo.bsky.social",
@@ -146,10 +146,22 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:634y4pmtpfspdjd5zhx5bmsn/bafkreicwjroj2tvy4565cwhrlpe3uiqqkb3yphbmg3zy7lnugu4q2xr2ou"
     },
     {
+      "handle": "freedomcat.com",
+      "display_name": "shino",
+      "count": 4,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mezohccz6q2lvatzegioj7x7/bafkreibxviomaeey3zjcxdzgoupox22nky4yb72uhn5zw22fesrrarkkka"
+    },
+    {
       "handle": "ysmr3104.bsky.social",
       "display_name": "さとし 📷🌟🗻☕️ Satoshi",
       "count": 4,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:354msocxidqdgg7xg32fyecc/bafkreigad4tcklgw3d6qamsbyg4yk6lm6qdjoigpxayrcpumsloj3n7nyu"
+    },
+    {
+      "handle": "suigyuk.bsky.social",
+      "display_name": "suigyuk.bsky.social",
+      "count": 4,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:b5cwhr6msdp5cnzf43nwasuy/bafkreifzjplidfsdlkhrgty3glhstdhz4jemyv2n55vwuxn4b2ox76kem4"
     },
     {
       "handle": "tetetep.bsky.social",
@@ -162,12 +174,6 @@
       "display_name": "maripony.bsky.social",
       "count": 3,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:jx7boel57ebxogo7exwiqrpa/bafkreiayxwey54t2mg3hf7tyfdjo7xe3sqavcxgt5nzvmbqfc2etkj2nqm"
-    },
-    {
-      "handle": "freedomcat.com",
-      "display_name": "shino",
-      "count": 3,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mezohccz6q2lvatzegioj7x7/bafkreibxviomaeey3zjcxdzgoupox22nky4yb72uhn5zw22fesrrarkkka"
     },
     {
       "handle": "sanmorishi.bsky.social",
@@ -192,12 +198,6 @@
       "display_name": "かん🐳",
       "count": 2,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3vm57fplarih5f5lpi2ixxeg/bafkreie7gdxs7ypr6swxxefw4m2josmftu72ofitq443srwr6qjq4oks3u"
-    },
-    {
-      "handle": "suigyuk.bsky.social",
-      "display_name": "suigyuk.bsky.social",
-      "count": 2,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:b5cwhr6msdp5cnzf43nwasuy/bafkreifzjplidfsdlkhrgty3glhstdhz4jemyv2n55vwuxn4b2ox76kem4"
     },
     {
       "handle": "kazmasa5150.bsky.social",
@@ -270,6 +270,12 @@
       "display_name": "Kenichi Ohtomi",
       "count": 1,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2yc6sgxkzwax6zhns72xehkz/bafkreieq7ojo5jsayftyxdq35dkg5lgaig64upoejr3uwlzqb5mowq4yra"
+    },
+    {
+      "handle": "kozakana.bsky.social",
+      "display_name": "こざかな",
+      "count": 1,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gc3wadykuuo2sevdubq72urb/bafkreidg3knrprhl4fipbafe4wkibvhsg7yg7i2ix5nzmkuvpackqvpsuy"
     }
   ]
 }
