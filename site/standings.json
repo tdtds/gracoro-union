@@ -2,10 +2,10 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-19T23:49:24+09:00",
+  "generated_at": "2026-12-20T12:50:10+09:00",
   "participants": 45,
-  "total_count": 391,
-  "counted_posts": 288,
+  "total_count": 394,
+  "counted_posts": 291,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
@@ -16,13 +16,13 @@
     {
       "handle": "pocketp.bsky.social",
       "display_name": "ポケ",
-      "count": 44,
+      "count": 45,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bgvq4aimxqfh3owblzydrscs/bafkreibylod7fvvqwa4dmkxfo476z3m2i2gnsbcyh35onciyyhfsjejysa"
     },
     {
       "handle": "ppoi.bsky.social",
       "display_name": "PPOI",
-      "count": 30,
+      "count": 31,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g43cnkwzmxw6zmxhgi66sxy3/bafkreid75k67wbx6ot2pbpibk7ijbqetwptslsr6anu4gqo5qfl7im432u"
     },
     {
@@ -44,16 +44,16 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qhcvkcxwhsdjmqcibkq42puu/bafkreiaeo4icaaf3emqff4gwdzgwwoqbtfysuzarfl7cssa6d5hvdpn7ra"
     },
     {
+      "handle": "hs9587.bsky.social",
+      "display_name": "hs9587.bsky.social",
+      "count": 15,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dpboaj6zslupfvh55s745uqh/bafkreido6h6422obpcnci2t5p53dnsqkj3m7lzpmpp46pccvmx3lg2rqlq"
+    },
+    {
       "handle": "taigo35.bsky.social",
       "display_name": "taigo",
       "count": 15,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g3zh4orjrpf6kk2ktiduttwh/bafkreigyc232gbadgfv4rti4dcfnnqin6gklvzorva25u7phvokgug6ive"
-    },
-    {
-      "handle": "hs9587.bsky.social",
-      "display_name": "hs9587.bsky.social",
-      "count": 14,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:dpboaj6zslupfvh55s745uqh/bafkreido6h6422obpcnci2t5p53dnsqkj3m7lzpmpp46pccvmx3lg2rqlq"
     },
     {
       "handle": "ak2next.bsky.social",
