@@ -2,15 +2,15 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-21T23:49:26+09:00",
+  "generated_at": "2026-12-22T12:50:07+09:00",
   "participants": 45,
-  "total_count": 400,
-  "counted_posts": 297,
+  "total_count": 404,
+  "counted_posts": 301,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる🐇🩵♣️なっすぃ～",
-      "count": 66,
+      "count": 67,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
@@ -22,7 +22,7 @@
     {
       "handle": "ppoi.bsky.social",
       "display_name": "PPOI",
-      "count": 32,
+      "count": 33,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g43cnkwzmxw6zmxhgi66sxy3/bafkreid75k67wbx6ot2pbpibk7ijbqetwptslsr6anu4gqo5qfl7im432u"
     },
     {
@@ -92,16 +92,16 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ktsk2rmjapthqffqhi725ckk/bafkreihsare7nkq62ehfaujmhdr2yril6gf5fewkh6hovao2eej6o34vea"
     },
     {
+      "handle": "mfjt.jp",
+      "display_name": "oɹıɥɐsɐɯ ɐʇıɾnɟ",
+      "count": 8,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:vmthqq65lqtilkew6sxvdlbo/bafkreianm7dljdhyste2btvoh75hpphglcvnpbk2fotqpp5tohrms35c2i"
+    },
+    {
       "handle": "nanaitanbo.bsky.social",
       "display_name": "七井",
       "count": 7,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zfzvqaz5ka72bhf6cvhl2z44/bafkreihgrgy7ukhfevbosbogghsv5wtixfqjclw4z5bcxlkyvel7eujzvi"
-    },
-    {
-      "handle": "mfjt.jp",
-      "display_name": "oɹıɥɐsɐɯ ɐʇıɾnɟ",
-      "count": 7,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:vmthqq65lqtilkew6sxvdlbo/bafkreianm7dljdhyste2btvoh75hpphglcvnpbk2fotqpp5tohrms35c2i"
     },
     {
       "handle": "anya-i.bsky.social",
@@ -116,16 +116,16 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6snp36zofbvtybdkuqzu4noo/bafkreidiw2zefukz44qznmkxa2z3r4ke63sinntwuzvgxcch5qfiumdoa4"
     },
     {
+      "handle": "shin0o.bsky.social",
+      "display_name": "shin0O",
+      "count": 6,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:chqie2psdpwygyj6vbrxspdq/bafkreieilon5lqvrd2mmoeh2yl75onmlxkqp2ouid5u453szrajvkb4i2a"
+    },
+    {
       "handle": "krbshi.bsky.social",
       "display_name": "くるぶし",
       "count": 5,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ak2vac5jdmi72szfelph36xj/bafkreigmzyf2gy2x77e7mwpf2rifhpnjjj4bxjyxrxik2imsqjzi273gyi"
-    },
-    {
-      "handle": "shin0o.bsky.social",
-      "display_name": "shin0O",
-      "count": 5,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:chqie2psdpwygyj6vbrxspdq/bafkreieilon5lqvrd2mmoeh2yl75onmlxkqp2ouid5u453szrajvkb4i2a"
     },
     {
       "handle": "nainaijuju.bsky.social",
