@@ -2,15 +2,15 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-22T12:50:07+09:00",
+  "generated_at": "2026-12-22T23:49:25+09:00",
   "participants": 45,
-  "total_count": 404,
-  "counted_posts": 301,
+  "total_count": 407,
+  "counted_posts": 303,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる🐇🩵♣️なっすぃ～",
-      "count": 67,
+      "count": 68,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
@@ -28,7 +28,7 @@
     {
       "handle": "tanigawa.bsky.social",
       "display_name": "谷川",
-      "count": 28,
+      "count": 30,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gprs2gnb24rb6fwy5q3v53vg/bafkreihhdxm7rgrrwygai6gf45qggk2g3xpoomhjx4o7xujyn2yciyd5lm"
     },
     {
