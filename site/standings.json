@@ -2,21 +2,21 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-23T12:50:09+09:00",
+  "generated_at": "2026-12-23T23:49:24+09:00",
   "participants": 45,
-  "total_count": 413,
-  "counted_posts": 308,
+  "total_count": 421,
+  "counted_posts": 313,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる🐇🩵♣️なっすぃ～",
-      "count": 70,
+      "count": 72,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
       "handle": "pocketp.bsky.social",
       "display_name": "ポケ",
-      "count": 45,
+      "count": 47,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bgvq4aimxqfh3owblzydrscs/bafkreibylod7fvvqwa4dmkxfo476z3m2i2gnsbcyh35onciyyhfsjejysa"
     },
     {
@@ -28,7 +28,7 @@
     {
       "handle": "tanigawa.bsky.social",
       "display_name": "谷川",
-      "count": 30,
+      "count": 32,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gprs2gnb24rb6fwy5q3v53vg/bafkreihhdxm7rgrrwygai6gf45qggk2g3xpoomhjx4o7xujyn2yciyd5lm"
     },
     {
@@ -44,6 +44,12 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qhcvkcxwhsdjmqcibkq42puu/bafkreiaeo4icaaf3emqff4gwdzgwwoqbtfysuzarfl7cssa6d5hvdpn7ra"
     },
     {
+      "handle": "taigo35.bsky.social",
+      "display_name": "taigo",
+      "count": 17,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g3zh4orjrpf6kk2ktiduttwh/bafkreigyc232gbadgfv4rti4dcfnnqin6gklvzorva25u7phvokgug6ive"
+    },
+    {
       "handle": "hs9587.bsky.social",
       "display_name": "hs9587.bsky.social",
       "count": 16,
@@ -54,12 +60,6 @@
       "display_name": "ak2next.bsky.social",
       "count": 16,
       "avatar": null
-    },
-    {
-      "handle": "taigo35.bsky.social",
-      "display_name": "taigo",
-      "count": 15,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g3zh4orjrpf6kk2ktiduttwh/bafkreigyc232gbadgfv4rti4dcfnnqin6gklvzorva25u7phvokgug6ive"
     },
     {
       "handle": "gurags.bsky.social",
