@@ -2,21 +2,21 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-24T12:50:05+09:00",
+  "generated_at": "2026-12-24T23:49:26+09:00",
   "participants": 45,
-  "total_count": 423,
-  "counted_posts": 315,
+  "total_count": 428,
+  "counted_posts": 319,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる🐇🩵♣️なっすぃ～",
-      "count": 73,
+      "count": 74,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
       "handle": "pocketp.bsky.social",
       "display_name": "ポケ",
-      "count": 47,
+      "count": 49,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bgvq4aimxqfh3owblzydrscs/bafkreibylod7fvvqwa4dmkxfo476z3m2i2gnsbcyh35onciyyhfsjejysa"
     },
     {
@@ -76,7 +76,7 @@
     {
       "handle": "mkouhei.bsky.social",
       "display_name": "Kouhei Maeda",
-      "count": 9,
+      "count": 10,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qbkmsuicsa52yhhjk3y4y23k/bafkreicvcl2gbsaez4kb54wiv4i5zf7a7hyop4uc5lq4hv2uhvttlmvo7e"
     },
     {
@@ -170,6 +170,12 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mzchm2nkwtbukxpi4v2y3ask/bafkreicp5z4wb2pxu7cgps4bbzrspgbmn2sibljygp75w4jfxizg7ruolm"
     },
     {
+      "handle": "minimum2scp.bsky.social",
+      "display_name": "YAMADA Tsuyoshi",
+      "count": 3,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mnjoc5m7y6pic2tnovsjqwp4/bafkreifl3gfa6snxqhzgcang7uckmb2nmlwo4qomc6jr4ihhmhynirvbgm"
+    },
+    {
       "handle": "maripony.bsky.social",
       "display_name": "maripony.bsky.social",
       "count": 3,
@@ -186,12 +192,6 @@
       "display_name": "KURANO Sadayuki",
       "count": 3,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:omkasqbaavnl4vgyiuzq3hya/bafkreifggpofkpnhfhabvb4wn2rb2ezhcve4xpfvvubtrzs2vx6a2f4h7m"
-    },
-    {
-      "handle": "minimum2scp.bsky.social",
-      "display_name": "YAMADA Tsuyoshi",
-      "count": 2,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mnjoc5m7y6pic2tnovsjqwp4/bafkreifl3gfa6snxqhzgcang7uckmb2nmlwo4qomc6jr4ihhmhynirvbgm"
     },
     {
       "handle": "kan.fushihara.net",
