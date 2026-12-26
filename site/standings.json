@@ -2,10 +2,10 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-25T23:49:25+09:00",
+  "generated_at": "2026-12-26T12:50:07+09:00",
   "participants": 45,
-  "total_count": 432,
-  "counted_posts": 322,
+  "total_count": 434,
+  "counted_posts": 324,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
@@ -22,7 +22,7 @@
     {
       "handle": "ppoi.bsky.social",
       "display_name": "PPOI",
-      "count": 35,
+      "count": 36,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g43cnkwzmxw6zmxhgi66sxy3/bafkreid75k67wbx6ot2pbpibk7ijbqetwptslsr6anu4gqo5qfl7im432u"
     },
     {
@@ -128,6 +128,12 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ak2vac5jdmi72szfelph36xj/bafkreigmzyf2gy2x77e7mwpf2rifhpnjjj4bxjyxrxik2imsqjzi273gyi"
     },
     {
+      "handle": "freedomcat.com",
+      "display_name": "shino",
+      "count": 5,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mezohccz6q2lvatzegioj7x7/bafkreibxviomaeey3zjcxdzgoupox22nky4yb72uhn5zw22fesrrarkkka"
+    },
+    {
       "handle": "nainaijuju.bsky.social",
       "display_name": "ニノ",
       "count": 5,
@@ -144,12 +150,6 @@
       "display_name": "nagachika",
       "count": 4,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:634y4pmtpfspdjd5zhx5bmsn/bafkreicwjroj2tvy4565cwhrlpe3uiqqkb3yphbmg3zy7lnugu4q2xr2ou"
-    },
-    {
-      "handle": "freedomcat.com",
-      "display_name": "shino",
-      "count": 4,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mezohccz6q2lvatzegioj7x7/bafkreibxviomaeey3zjcxdzgoupox22nky4yb72uhn5zw22fesrrarkkka"
     },
     {
       "handle": "ysmr3104.bsky.social",
