@@ -2,15 +2,15 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-28T12:50:05+09:00",
+  "generated_at": "2026-12-28T23:49:26+09:00",
   "participants": 45,
-  "total_count": 448,
-  "counted_posts": 336,
+  "total_count": 454,
+  "counted_posts": 342,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる🐇🩵♣️なっすぃ～",
-      "count": 79,
+      "count": 80,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
@@ -56,16 +56,16 @@
       "avatar": null
     },
     {
+      "handle": "gurags.bsky.social",
+      "display_name": "ぐら",
+      "count": 17,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:asl3nyv72drjfrilziiwftck/bafkreibwu6n2uhu7hkxasxeofumg5rmrtlcvoez7axetpnh6n6un74br6y"
+    },
+    {
       "handle": "taigo35.bsky.social",
       "display_name": "taigo",
       "count": 17,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:g3zh4orjrpf6kk2ktiduttwh/bafkreigyc232gbadgfv4rti4dcfnnqin6gklvzorva25u7phvokgug6ive"
-    },
-    {
-      "handle": "gurags.bsky.social",
-      "display_name": "ぐら",
-      "count": 15,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:asl3nyv72drjfrilziiwftck/bafkreibwu6n2uhu7hkxasxeofumg5rmrtlcvoez7axetpnh6n6un74br6y"
     },
     {
       "handle": "mizusawa.freelance.ne.jp",
@@ -104,16 +104,16 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zfzvqaz5ka72bhf6cvhl2z44/bafkreihgrgy7ukhfevbosbogghsv5wtixfqjclw4z5bcxlkyvel7eujzvi"
     },
     {
+      "handle": "y-aki.bsky.social",
+      "display_name": "y-Aki",
+      "count": 7,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6snp36zofbvtybdkuqzu4noo/bafkreidiw2zefukz44qznmkxa2z3r4ke63sinntwuzvgxcch5qfiumdoa4"
+    },
+    {
       "handle": "anya-i.bsky.social",
       "display_name": "aya",
       "count": 6,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2hvobflqc4irfojvvbmmk6a3/bafkreibyjmlc7gb6tr6nh5txzfvd3fm2lp47j3wvamspxoyficlkecunfm"
-    },
-    {
-      "handle": "y-aki.bsky.social",
-      "display_name": "y-Aki",
-      "count": 6,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:6snp36zofbvtybdkuqzu4noo/bafkreidiw2zefukz44qznmkxa2z3r4ke63sinntwuzvgxcch5qfiumdoa4"
     },
     {
       "handle": "shin0o.bsky.social",
@@ -128,10 +128,22 @@
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ak2vac5jdmi72szfelph36xj/bafkreigmzyf2gy2x77e7mwpf2rifhpnjjj4bxjyxrxik2imsqjzi273gyi"
     },
     {
+      "handle": "nagachika.bsky.social",
+      "display_name": "nagachika",
+      "count": 5,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:634y4pmtpfspdjd5zhx5bmsn/bafkreicwjroj2tvy4565cwhrlpe3uiqqkb3yphbmg3zy7lnugu4q2xr2ou"
+    },
+    {
       "handle": "freedomcat.com",
       "display_name": "shino",
       "count": 5,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mezohccz6q2lvatzegioj7x7/bafkreibxviomaeey3zjcxdzgoupox22nky4yb72uhn5zw22fesrrarkkka"
+    },
+    {
+      "handle": "ysmr3104.bsky.social",
+      "display_name": "さとし 📷🌟🗻☕️ Satoshi",
+      "count": 5,
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:354msocxidqdgg7xg32fyecc/bafkreigad4tcklgw3d6qamsbyg4yk6lm6qdjoigpxayrcpumsloj3n7nyu"
     },
     {
       "handle": "nainaijuju.bsky.social",
@@ -144,18 +156,6 @@
       "display_name": "DALUMA♪",
       "count": 4,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ektv663sn5gs7rf4n7rgotqx/bafkreid754w2ks6du6me5yhqjvmi4xyhq36d3ts6klodt46bfpsdzy2lpq"
-    },
-    {
-      "handle": "nagachika.bsky.social",
-      "display_name": "nagachika",
-      "count": 4,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:634y4pmtpfspdjd5zhx5bmsn/bafkreicwjroj2tvy4565cwhrlpe3uiqqkb3yphbmg3zy7lnugu4q2xr2ou"
-    },
-    {
-      "handle": "ysmr3104.bsky.social",
-      "display_name": "さとし 📷🌟🗻☕️ Satoshi",
-      "count": 4,
-      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:354msocxidqdgg7xg32fyecc/bafkreigad4tcklgw3d6qamsbyg4yk6lm6qdjoigpxayrcpumsloj3n7nyu"
     },
     {
       "handle": "suigyuk.bsky.social",
