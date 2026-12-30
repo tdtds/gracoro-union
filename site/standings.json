@@ -2,21 +2,21 @@
   "season": "2026",
   "season_start": "2026-11-25",
   "season_end": null,
-  "generated_at": "2026-12-30T12:50:12+09:00",
+  "generated_at": "2026-12-30T23:49:24+09:00",
   "participants": 45,
-  "total_count": 460,
-  "counted_posts": 348,
+  "total_count": 463,
+  "counted_posts": 351,
   "standings": [
     {
       "handle": "nathyxyb52.bsky.social",
       "display_name": "まじかる🐇🩵♣️なっすぃ～",
-      "count": 83,
+      "count": 84,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:hecj3tvjlq4lzmxdbeot76iq/bafkreicek7qb73xf3ikghgilllfi33cefwmogtokiwzw6wa6zaox3f7u6i"
     },
     {
       "handle": "pocketp.bsky.social",
       "display_name": "ポケ",
-      "count": 56,
+      "count": 57,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:bgvq4aimxqfh3owblzydrscs/bafkreibylod7fvvqwa4dmkxfo476z3m2i2gnsbcyh35onciyyhfsjejysa"
     },
     {
@@ -76,7 +76,7 @@
     {
       "handle": "mkouhei.bsky.social",
       "display_name": "Kouhei Maeda",
-      "count": 11,
+      "count": 12,
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qbkmsuicsa52yhhjk3y4y23k/bafkreicvcl2gbsaez4kb54wiv4i5zf7a7hyop4uc5lq4hv2uhvttlmvo7e"
     },
     {
